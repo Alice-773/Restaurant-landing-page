@@ -8,7 +8,7 @@ O projeto foi construído com foco em organização de código, responsividade e
 
 ## 🌐 Deploy
 
-👉 [Visualizar projeto online](SEU_LINK_AQUI)
+👉 [Visualizar projeto online]( https://alice-773.github.io/Restaurant-landing-page/)
 
 ---
 
